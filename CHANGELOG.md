@@ -1,5 +1,11 @@
 # Change log
 
+## December 12, 2026: nine session-harvested workflows
+
+Added nine workflows harvested from a deep search of all Cindy sessions (new and earlier), bringing the standalone catalog to 51 workflows: [Work-Pattern Report](09-agency-brain-systems/43-work-pattern-report.md), [Live Progress Dashboard](05-team-leadership/44-live-progress-dashboard.md), [Model Fleet Cost Ops](08-finance-profitability/45-model-fleet-cost-ops.md), [Gated Cron Runbooks](09-agency-brain-systems/46-gated-cron-runbooks.md), [Client Handover Package](02-client-success/47-client-handover-package.md), [Workspace Consolidation](09-agency-brain-systems/48-workspace-consolidation.md), [Shopify Dropship Catalog Ops](04-delivery-operations/49-shopify-dropship-catalog-ops.md), [Daily SEO Blog Publisher](06-marketing-content/50-daily-seo-blog-publisher.md), and [Research Paper & Journal Writing](07-research-intelligence/51-research-paper-writing.md).
+
+These were distilled from skills created in prior working sessions and generalized for a public library: client names, server addresses, credential paths and vendor-specific rules were removed or abstracted into per-client inputs. They are standalone reference workflows adapted from exercised session methods; static format checks and the original session runs are not evidence of cross-model reliability. No new category folders were added.
+
 ## December 12, 2026: session lessons to the library
 
 Added [Session Lessons to Library & Marketplace](09-agency-brain-systems/42-session-learn-publish.md), bringing the standalone catalog to 42 workflows. Adapts an approved Cindy Learn draft into the repo format, updates catalog/changelog/README together, pushes only after approval, and publishes Cindy plugins as free review-gated listings — including honest handling of "paid after a trial" requests on a marketplace with no built-in billing.

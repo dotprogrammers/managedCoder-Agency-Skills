@@ -1,4 +1,4 @@
-# All 42 Agency Skills
+# All 51 Agency Skills
 
 These skills support ManagedCoder's goal: help agency owners become AI-first operators and reduce founder dependency through shared knowledge and repeatable operating systems.
 
@@ -6,7 +6,7 @@ Pick the recurring problem you want to solve. Open its skill, provide the reques
 
 [Start here](START-HERE.md) · [Latest updates](CHANGELOG.md)
 
-The plugin release candidate contains a separate subset: six operating skills plus context setup. This catalog lists the 42 standalone reference workflows.
+The plugin release candidate contains a separate subset: six operating skills plus context setup. This catalog lists the 51 standalone reference workflows.
 
 ## Owner Command & Direction
 
@@ -26,6 +26,7 @@ The plugin release candidate contains a separate subset: six operating skills pl
 |---|---|
 | 01 | [Client Status Report](02-client-success/01-client-status-report.md) |
 | 19 | [Client Health Review](02-client-success/19-client-health-review.md) |
+| 47 | [Client Handover Package](02-client-success/47-client-handover-package.md) |
 
 ## Sales & Pipeline
 
@@ -49,6 +50,7 @@ The plugin release candidate contains a separate subset: six operating skills pl
 | 03 | [Meeting Processor](04-delivery-operations/03-meeting-notes-to-tasks.md) |
 | 20 | [Scope Creep Watchdog](04-delivery-operations/20-scope-creep-watchdog.md) |
 | 21 | [Project Risk Review](04-delivery-operations/21-project-risk-review.md) |
+| 49 | [Shopify Dropship Catalog Ops](04-delivery-operations/49-shopify-dropship-catalog-ops.md) |
 
 ## Team & Leadership
 
@@ -59,6 +61,7 @@ The plugin release candidate contains a separate subset: six operating skills pl
 | 08 | [Manager Accountability Scorecard](05-team-leadership/08-manager-accountability-scorecard.md) |
 | 11 | [1:1 Prep & Follow-Up](05-team-leadership/11-1on1-prep-and-followup.md) |
 | 22 | [Capacity & Overload Review](05-team-leadership/22-capacity-overload-review.md) |
+| 44 | [Live Progress Dashboard](05-team-leadership/44-live-progress-dashboard.md) |
 
 ## Marketing, Voice & Content
 
@@ -68,6 +71,7 @@ The plugin release candidate contains a separate subset: six operating skills pl
 | 29 | [Owner Email Rules](06-marketing-content/29-owner-email-rules.md) |
 | 30 | [Owner Blog Post](06-marketing-content/30-owner-blog-post.md) |
 | 34 | [Weekly Marketing & Sales Review](06-marketing-content/34-weekly-marketing-sales-review.md) |
+| 50 | [Daily SEO Blog Publisher](06-marketing-content/50-daily-seo-blog-publisher.md) |
 
 ## Research & Intelligence
 
@@ -75,6 +79,7 @@ The plugin release candidate contains a separate subset: six operating skills pl
 |---|---|
 | 04 | [Competitor / Prospect Scan](07-research-intelligence/04-competitor-prospect-scan.md) |
 | 31 | [Lead Research Brief](07-research-intelligence/31-lead-research-brief.md) |
+| 51 | [Research Paper & Journal Writing](07-research-intelligence/51-research-paper-writing.md) |
 
 ## Finance & Profitability
 
@@ -82,6 +87,7 @@ The plugin release candidate contains a separate subset: six operating skills pl
 |---|---|
 | 23 | [Project Margin Leakage Review](08-finance-profitability/23-project-margin-leakage-review.md) |
 | 32 | [Contract Red-Flag Review](08-finance-profitability/32-contract-red-flag-review.md) |
+| 45 | [Model Fleet Cost Ops](08-finance-profitability/45-model-fleet-cost-ops.md) |
 
 ## Agency Brain & Systems
 
@@ -93,6 +99,9 @@ The plugin release candidate contains a separate subset: six operating skills pl
 | 38 | [Ask the Brain](09-agency-brain-systems/38-ask-the-brain.md) |
 | 39 | [Brain Health Check](09-agency-brain-systems/39-brain-health-check.md) |
 | 42 | [Session Lessons to Library & Marketplace](09-agency-brain-systems/42-session-learn-publish.md) |
+| 43 | [Work-Pattern Report](09-agency-brain-systems/43-work-pattern-report.md) |
+| 46 | [Gated Cron Runbooks](09-agency-brain-systems/46-gated-cron-runbooks.md) |
+| 48 | [Workspace Consolidation](09-agency-brain-systems/48-workspace-consolidation.md) |
 
 ## Events
 
