@@ -1,4 +1,4 @@
-# All 41 Agency Skills
+# All 42 Agency Skills
 
 These skills support ManagedCoder's goal: help agency owners become AI-first operators and reduce founder dependency through shared knowledge and repeatable operating systems.
 
@@ -6,7 +6,7 @@ Pick the recurring problem you want to solve. Open its skill, provide the reques
 
 [Start here](START-HERE.md) · [Latest updates](CHANGELOG.md)
 
-The plugin release candidate contains a separate subset: six operating skills plus context setup. This catalog lists the 41 standalone reference workflows.
+The plugin release candidate contains a separate subset: six operating skills plus context setup. This catalog lists the 42 standalone reference workflows.
 
 ## Owner Command & Direction
 
@@ -92,6 +92,7 @@ The plugin release candidate contains a separate subset: six operating skills pl
 | 37 | [Build the Brain](09-agency-brain-systems/37-build-the-brain.md) |
 | 38 | [Ask the Brain](09-agency-brain-systems/38-ask-the-brain.md) |
 | 39 | [Brain Health Check](09-agency-brain-systems/39-brain-health-check.md) |
+| 42 | [Session Lessons to Library & Marketplace](09-agency-brain-systems/42-session-learn-publish.md) |
 
 ## Events
 

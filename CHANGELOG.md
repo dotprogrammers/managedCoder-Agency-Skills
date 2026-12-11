@@ -1,5 +1,11 @@
 # Change log
 
+## December 12, 2026: session lessons to the library
+
+Added [Session Lessons to Library & Marketplace](09-agency-brain-systems/42-session-learn-publish.md), bringing the standalone catalog to 42 workflows. Adapts an approved Cindy Learn draft into the repo format, updates catalog/changelog/README together, pushes only after approval, and publishes Cindy plugins as free review-gated listings — including honest handling of "paid after a trial" requests on a marketplace with no built-in billing.
+
+Adapted from a Learn draft approved on 2026-12-12 in the source session (Parameter Wheeler plugin build and marketplace submission). The repo and marketplace steps were exercised once in that session; static format checks and a single exercised run are not evidence of cross-model reliability.
+
 ## November 12, 2026: relationship tiers
 
 Added [Relationship Network Keeper](03-sales-pipeline/41-relationship-network-keeper.md), bringing the standalone catalog to 41 workflows. Sorts contacts into Network of 90, List of 20, or Lead before anything is drafted, so partners and clients stop getting cold pitches. Drafts 3 short relationship touches a day and proposes record updates for approval. Inspired by the network of 90 and list of 20 ideas from Book Yourself Solid.

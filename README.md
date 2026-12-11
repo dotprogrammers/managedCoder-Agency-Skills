@@ -6,11 +6,11 @@ Created by [Shahed Islam](https://github.com/shahedsj), co-founder of SJ Innovat
 
 ManagedCoder helps agency owners become AI-first operators. Learn from real agency systems, copy a useful workflow, adapt it to your business, and build operating knowledge your team can reuse.
 
-This repository is the free Skills layer: **41 reusable workflows across 10 agency operating areas.**
+This repository is the free Skills layer: **42 reusable workflows across 10 agency operating areas.**
 
 Start with one Markdown file and the information you already have. Use it with ChatGPT, Claude, Gemini, Codex or another capable AI. No CRM connection or paid ManagedCoder product is required for the standalone workflows. Results depend on the model and the evidence you provide.
 
-[**Start in 5 minutes**](START-HERE.md) · [**Browse all 40 skills**](CATALOG.md) · [**See what changed**](CHANGELOG.md) · [**Try the plugin release candidate**](docs/plugin/INSTALL.md)
+[**Start in 5 minutes**](START-HERE.md) · [**Browse all 42 skills**](CATALOG.md) · [**See what changed**](CHANGELOG.md) · [**Try the plugin release candidate**](docs/plugin/INSTALL.md)
 
 ## The vision behind the library
 
@@ -35,13 +35,17 @@ The free files should help even if you never buy a product. Start with supplied 
 
 | What you can use | Current scope |
 |---|---|
-| Public skill library | 41 Markdown workflows across 10 agency operating areas |
+| Public skill library | 42 Markdown workflows across 10 agency operating areas |
 | Standalone use | Paste relevant notes, tasks, project or CRM information into your AI with the selected skill |
 | Connected use | Optional guidance for using your own authorized tools; this repository does not provide a working connection to your systems |
 | Agency Operations plugin | Release candidate with 6 operating skills plus context setup; not the full 41-skill catalog |
 | Public plugin directory | Not published or approved; see [publishing status](docs/plugin/PUBLISHING.md) |
 
-## Latest update: November 12, 2026
+## Latest update: December 12, 2026
+
+- **New: [Session Lessons to Library & Marketplace](09-agency-brain-systems/42-session-learn-publish.md).** Ship what a working AI session produced: adapt an approved learned skill into this library's numbered workflow format, update the indexes, push after approval, and publish Cindy plugins as free review-gated listings with honest billing handling. Brings the standalone catalog to 42 skills.
+
+### November 12, 2026
 
 - **New: [Relationship Network Keeper](03-sales-pipeline/41-relationship-network-keeper.md).** Sort every contact into Network of 90, List of 20, or Lead before you draft, so partners and clients stop getting cold pitches. Drafts 3 short relationship touches a day. Brings the standalone catalog to 41 skills.
 
